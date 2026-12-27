@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Balajinelakurthi07?style=flat-square&logo=github&label=Followers&color=0D9488" alt="GitHub followers" />
-  <img src="https://visitorbadge.io/api/badge?page_id=https%3A%2F%2Fgithub.com%2FBalajinelakurthi07&countColor=%230D9488" alt="Profile visitors" />
+  <img src="https://komarev.com/ghpvc/?username=Balajinelakurthi07&label=Profile%20views&color=0D9488&style=flat-square" alt="Profile views" />
 </p>
 
 ## Building AI systems that are measurable, reliable and useful.
@@ -17,9 +17,6 @@ I build at the intersection of **applied AI, agent engineering and backend syste
 
 ## GitHub dashboard
 
-<p align="center">
-  <img width="98%" src="https://metrics.lecoq.io/Balajinelakurthi07?template=classic&base=header%2Cactivity%2Ccommunity%2Crepositories%2Cmetadata&isocalendar=1&isocalendar.duration=full-year&languages=1&languages.limit=8&habits=1&habits.charts=yes&habits.facts=no&config.timezone=Asia%2FKolkata&config.display=large" alt="GitHub Metrics — contribution calendar, languages and coding habits" />
-</p>
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Balajinelakurthi07&theme=github_dark" alt="Contribution activity over time" />
 </p>
@@ -38,14 +35,14 @@ I build at the intersection of **applied AI, agent engineering and backend syste
 ### 3D contribution calendar
 
 <p align="center">
-  <img width="98%" src="https://github-profiles-insights.vercel.app/api/contrib-3d?username=Balajinelakurthi07&style=night-green&animate=false" alt="Isometric GitHub contribution calendar" />
+  <img width="98%" src="./assets/contributions-3d.svg" alt="3D chart of public contribution activity, snapshot as of December 28, 2026" />
 </p>
 
-### Achievements
+## Tech stack
 
-<p align="center">
-  <img width="98%" src="https://github-profile-trophy.vercel.app/?username=Balajinelakurthi07&theme=darkhub&no-frame=true&no-bg=true&column=5&margin-w=8" alt="GitHub profile trophies" />
-</p>
+<p align="center"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,react,postgres,mongodb,docker,git,github,linux,pytorch&perline=6" alt="Python, TypeScript, Node.js, FastAPI, React, PostgreSQL, MongoDB, Docker, Git, GitHub, Linux and PyTorch" /></p>
+
+**AI engineering:** RAG · multimodal retrieval · LLM evaluation · agent orchestration · MCP · vector search
 
 ## Selected projects
 
@@ -61,11 +58,5 @@ I build at the intersection of **applied AI, agent engineering and backend syste
 - **BitLens:** Binary quantization with full-precision rescoring preserved nearly identical NDCG@5 across three retrieval benchmarks. [See the benchmark report](https://github.com/Balajinelakurthi07/Bitlens/blob/main/benchmarks/BENCHMARK_REPORT.md).
 - **Pi-Memo:** A standalone instruction and rule auditing engine performs deterministic checks with zero LLM calls. [Explore the architecture and evidence](https://github.com/Balajinelakurthi07/Pi_memo#architecture).
 - **Research:** Published work on sports image classification using deep neural networks (IJCAR).
-
-## Tech stack
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,ts,nodejs,fastapi,react,postgres,mongodb,docker,git,github,linux,pytorch&perline=6" alt="Python, TypeScript, Node.js, FastAPI, React, PostgreSQL, MongoDB, Docker, Git, GitHub, Linux and PyTorch" /></p>
-
-**AI engineering:** RAG · multimodal retrieval · LLM evaluation · agent orchestration · MCP · vector search
 
 <p align="center"><em>Build. Measure. Learn. Repeat.</em></p>
