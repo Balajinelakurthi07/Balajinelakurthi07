@@ -30,8 +30,7 @@ I build at the intersection of **applied AI, agent engineering and backend syste
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Balajinelakurthi07&show_icons=true&theme=transparent&hide_border=true&hide_rank=true&title_color=0D9488" alt="GitHub activity statistics" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=Balajinelakurthi07&theme=transparent&hide_border=true&ring=0D9488&fire=0D9488&currStreakLabel=0D9488" alt="GitHub contribution streak" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=Balajinelakurthi07&theme=transparent&hide_border=true&ring=0D9488&fire=0D9488&currStreakLabel=0D9488" alt="GitHub contribution streak" width="85%" />
 </p>
 
 <p align="center"><em>Build. Measure. Learn. Repeat.</em></p>
